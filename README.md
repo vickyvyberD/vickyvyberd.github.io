@@ -20,23 +20,31 @@ Business owners who may never have hired a web developer. It works if a visitor 
 | `terms.html` | Terms for the website and for client work. |
 | `404.html` | Shown by GitHub Pages for any wrong address. |
 | `style.css` | Styles for every page except the company profile. |
-| `img/`, `fonts/` | Pictures, and Archivo (SIL Open Font License, see `fonts/OFL.txt`). |
+| `img/`, `fonts/` | Pictures, and two fonts under the SIL Open Font License. Figtree is used everywhere except the company profile, which uses Archivo. |
 
 There is no build step. To see it locally, run `python3 -m http.server` in this folder and open http://localhost:8000.
+
+## The look
+
+Inspired by [Bird Album](https://birdalbum.com/): dotted paper, white rounded cards, one heavy heading and big cut-out stickers. The code, the drawings and the words are this site's own. The stickers (`img/st-*.webp`) were modelled in Blender for this site and saved as ordinary pictures.
 
 ## Design decisions
 
 | Decision | Principle |
 |---|---|
 | Name on the left, menu on the right, contact at the end | Jakob's law: it works like the sites people already know |
-| Four services, one main button on the first screen | Hick's law and Miller's law: few choices, easy to hold in mind |
+| Four services, one yellow button on the first screen | Hick's law and Miller's law: few choices, easy to hold in mind |
+| The first screen asks one easy question, and the answer goes into the email | Tesler's law, and it is easier to start than a blank form |
+| Every service has its own sticker, in one style | Aesthetic-usability effect, and a picture is found faster than a heading |
+| One card on the page has a yellow outline: the audit | Von Restorff effect |
 | Every button and link row is at least 44 px tall | Fitts's law |
-| Red is kept for audit marks, highlights and hover | Von Restorff effect: the marked problem is what you notice |
+| Red is kept for audit marks | Von Restorff effect: the marked problem is what you notice |
 | The form writes the email and asks what a quote needs | Tesler's law: the page takes on the hard part |
 | Every field is optional and accepts any text | Postel's law |
-| No 3D and no animation library, so the page responds at once | Doherty threshold |
+| No live 3D and no animation library, so the page responds at once. On phones the main sticker is smaller, so the question and its button fit on most first screens | Doherty threshold and Fitts's law |
+| Answers to cost, ownership and fixes sit just above the form | The questions that stop people from writing. They must match `terms.html` |
 | The page ends on a finished message, ready to send | Peak-end rule |
-| The 2026 page is linked once, from About, and not from the menu | Hick's law: a joke should not compete with the four services |
+| The 2026 page is a small link beside the audit and one at the end, and is not in the menu | Hick's law: a joke should not compete with the four services |
 | It ends on a button to ask for an audit | Peak-end rule |
 | Privacy and terms links sit in the footer | Jakob's law: that is where people look for them |
 | Legal pages open with a short summary, then split into three named groups | Miller's law |
@@ -56,3 +64,7 @@ The main duties of India's Digital Personal Data Protection Act, 2023 start on 1
 ## Before changing a number
 
 The figures in `audit.html` and in the samples section of `index.html` come from Lighthouse 13.9.1 on its phone profile, median of three runs. If you change the page a lot, measure it again and update both.
+
+## Before changing the terms
+
+The questions section of `index.html` repeats promises from `terms.html` and `privacy.html`. Change them together.
