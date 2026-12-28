@@ -26,19 +26,19 @@ There is no build step. To see it locally, run `python3 -m http.server` in this 
 
 ## The look
 
-Inspired by [Bird Album](https://birdalbum.com/): dotted paper, white rounded cards, one heavy heading and big cut-out stickers. The code, the drawings and the words are this site's own. The stickers (`img/st-*.webp`) were modelled in Blender for this site and saved as ordinary pictures.
+Inspired by [Bird Album](https://birdalbum.com/): dotted paper, rounded cards, one heavy heading and big cut-out stickers. The colours are beige, orange and brown, set once at the top of `style.css`. The code, the drawings and the words are this site's own. The stickers (`img/st-*.webp`) were modelled in Blender for this site and saved as ordinary pictures.
 
 ## Design decisions
 
 | Decision | Principle |
 |---|---|
 | Name on the left, menu on the right, contact at the end | Jakob's law: it works like the sites people already know |
-| Four services, one yellow button on the first screen | Hick's law and Miller's law: few choices, easy to hold in mind |
+| Four services, one orange button on the first screen | Hick's law and Miller's law: few choices, easy to hold in mind |
 | The first screen asks one easy question, and the answer goes into the email | Tesler's law, and it is easier to start than a blank form |
 | Every service has its own sticker, in one style | Aesthetic-usability effect, and a picture is found faster than a heading |
-| One card on the page has a yellow outline: the audit | Von Restorff effect |
+| One card on the page has an orange outline: the audit | Von Restorff effect |
 | Every button and link row is at least 44 px tall | Fitts's law |
-| Red is kept for audit marks | Von Restorff effect: the marked problem is what you notice |
+| Red is kept for audit marks, because an orange mark would be lost on this page | Von Restorff effect: the marked problem is what you notice |
 | The form writes the email and asks what a quote needs | Tesler's law: the page takes on the hard part |
 | Every field is optional and accepts any text | Postel's law |
 | No live 3D and no animation library, so the page responds at once. On phones the main sticker is smaller, so the question and its button fit on most first screens | Doherty threshold and Fitts's law |
