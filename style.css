@@ -137,6 +137,7 @@ section{margin-top:clamp(64px,8vw,104px)}
 
 /* the way out: every other page */
 .more{display:flex;flex-wrap:wrap;gap:12px;margin-top:40px}
+.wink{margin-top:36px;color:var(--soft)}.wink a{display:inline-flex;min-height:44px;align-items:center;font-weight:700;color:var(--ink)}.wink+.tip{margin-top:6px}
 /* the UPI link only works on a phone, so only phones get it */
 .tip{margin-top:30px;color:var(--soft)}.tip b{color:var(--ink);font-weight:800;white-space:nowrap;-webkit-user-select:all;user-select:all}.tip a{display:none;min-height:44px;align-items:center;font-weight:700;color:var(--ink)}
 @media(pointer:coarse){.tip a{display:inline-flex}}
