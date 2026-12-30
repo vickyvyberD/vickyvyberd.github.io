@@ -217,3 +217,5 @@ body:has(.lost) main{flex:1;width:100%}body:has(.lost) footer{width:100%}
 @media(prefers-reduced-motion:reduce){.marked path{animation:none}*{transition:none!important}}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 @media print{.top nav,.skip,.noprint,.more{display:none}.top{position:static}body{background:none}section{margin-top:28px}.finds>li{break-inside:avoid}}
+.kinds .price{margin-top:10px}
+.kinds .price b{font-weight:700}

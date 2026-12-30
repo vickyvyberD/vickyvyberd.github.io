@@ -40,6 +40,7 @@ Inspired by [Bird Album](https://birdalbum.com/): dotted paper, rounded cards, o
 | Every button and link row is at least 44 px tall | Fitts's law |
 | Red is kept for audit marks, because an orange mark would be lost on this page | Von Restorff effect: the marked problem is what you notice |
 | The form writes the email and asks what a quote needs | Tesler's law: the page takes on the hard part |
+| One starting price on each service card, with no packages | Jakob's law and Hick's law |
 | Every field is optional and accepts any text | Postel's law |
 | No live 3D and no animation library, so the page responds at once. On phones the main sticker is smaller, so the question and its button fit on most first screens | Doherty threshold and Fitts's law |
 | Answers to cost, ownership and fixes sit just above the form | The questions that stop people from writing. They must match `terms.html` |
@@ -68,3 +69,7 @@ The figures in `audit.html` and in the samples section of `index.html` come from
 ## Before changing the terms
 
 The questions section of `index.html` repeats promises from `terms.html` and `privacy.html`. Change them together.
+
+## Before changing a price or the hours
+
+Each starting price is in two places in `index.html`: on its service card and in the answer to "What does it cost?". Change both. The hours are only in "When do you work?". Prices are in US dollars, and clients in India get a rupee quote. The answer on how to pay from abroad is left out until the payment accounts are open.
